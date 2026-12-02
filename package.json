@@ -7,14 +7,14 @@
 		"prepare": "husky"
 	},
 	"devDependencies": {
-		"@commitlint/cli": "^21.2.4",
-		"@commitlint/config-conventional": "^21.2.4",
-		"@droidsolutions-oss/semantic-release-nuget": "^2.1.1",
-		"@droidsolutions-oss/semantic-release-update-file": "^2.0.0",
+		"@commitlint/cli": "^21.3.0",
+		"@commitlint/config-conventional": "^21.3.0",
+		"@droidsolutions-oss/semantic-release-nuget": "^2.1.2",
+		"@droidsolutions-oss/semantic-release-update-file": "^2.0.2",
 		"@semantic-release/changelog": "^7.0.0",
 		"@semantic-release/git": "^11.0.1",
 		"husky": "^9.1.7",
-		"semantic-release": "^25.0.9"
+		"semantic-release": "^26.0.1"
 	},
 	"release": {
 		"branches": [
