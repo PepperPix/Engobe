@@ -10,8 +10,8 @@
 
   <ItemGroup>
     <PackageReference Include="Spectre.Console.Cli.Testing" Version="0.57.*" />
-    <PackageReference Include="TUnit" Version="1.75.*" />
-    <PackageReference Include="TUnit.Mocks" Version="1.75.*" />
+    <PackageReference Include="TUnit" Version="1.90.2" />
+    <PackageReference Include="TUnit.Mocks" Version="1.90.2" />
   </ItemGroup>
 
   <ItemGroup>

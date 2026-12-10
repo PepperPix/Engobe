@@ -26,7 +26,7 @@
 
   <ItemGroup>
     <PackageReference Include="Spectre.Console.Cli" Version="0.57.*" />
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.13" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
   </ItemGroup>
 
   <!-- NuGet's symbol server rejects native Windows PDBs shipped by runtime dependencies. -->
